@@ -43,7 +43,8 @@ const bioImages={
   6:['p03.jpg','Performance with colour projection','left wide-photo',true],
   8:['p04.jpg','Santi Costanzo working with guitar and electronics','right medium-photo',true],
   9:['feet-pedalboard.png','Pedalboard viewed from above','left feet-photo'],
-  11:['portrait-original.webp','Portrait of Santi Costanzo','right author-portrait']
+  11:['portrait-original.webp','Portrait of Santi Costanzo','right author-portrait portrait-desktop'],
+  12:['portrait-original.webp','Portrait of Santi Costanzo','right author-portrait portrait-mobile']
 };
 function about(){return `<article class="bio about-bio"><h1 class="page">About</h1><div class="biography-copy">${biography.map((p,i)=>{const photo=bioImages[i];return `${photo?`<figure class="bio-photo ${photo[2]}"><img src="${photo[0]}" alt="${photo[1]}" ${i?'loading="lazy"':''}></figure>`:''}<p>${esc(p)}</p>`}).join('')}<small class="photo-byline" style="clear:both;margin-top:12px;font-size:9px">PH Corrado Lorenzo Vasquez · Portrait: Carlotta Zizza</small></div></article>`}
 const editionsData=[
