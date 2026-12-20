@@ -546,3 +546,15 @@ cite{font-weight:400}
  .grid .archive-copy .catalogue-code{font-size:11px;line-height:1.4;margin-top:9px;overflow-wrap:anywhere}
  .grid .archive-item:focus-visible{outline:2px solid #111;outline-offset:3px}
 }
+
+/* Desktop Press: integrate the printed archive into the reviews column. */
+@media(min-width:721px){
+ .press-columns>section,.press-columns>aside{min-width:0}
+ .press-columns>section>.print-archive{margin-top:clamp(24px,3vw,44px);padding-top:clamp(16px,2vw,28px)}
+ .press-columns .print-archive h2{margin-bottom:15px}
+ .press-columns .print-archive .strip{margin-bottom:clamp(14px,1.5vw,24px)}
+ .press-columns .print-grid{gap:clamp(12px,2vw,30px)}
+ .press-columns .print-image{height:clamp(170px,22vw,320px);padding:clamp(8px,1vw,16px)}
+ .press-columns .print-document figcaption{gap:8px;margin-top:12px}
+ .press-columns .print-document h3{font-size:clamp(19px,1.8vw,27px)}
+}
