@@ -577,5 +577,5 @@ cite{font-weight:400}
 
 /* Give the latest release a distinct editorial scale on mobile. */
 @media(max-width:720px){
- .grid .archive-item[href="#release/risonanze-autocracy-of-deception-volume-iii"]{grid-template-columns:55% minmax(0,1fr);gap:clamp(12px,3.5vw,24px)}
+ .grid .archive-item[href="#release/risonanze-autocracy-of-deception-volume-iii"]{grid-template-columns:60% minmax(0,1fr);gap:clamp(12px,3.5vw,24px)}
 }
