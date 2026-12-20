@@ -602,3 +602,8 @@ cite{font-weight:400}
  .sound-practice{width:max-content;max-width:92%;grid-template-columns:clamp(285px,26vw,410px) clamp(148px,13.65vw,199px);padding-right:clamp(12px,1.35vw,22px)}
  .sound-practice>img{width:100%;object-position:center}
 }
+
+/* Desktop: align the Ricci excerpt with the centred practice strip. */
+@media(min-width:721px){
+ .home-practice-quote{width:calc(clamp(285px,26vw,410px) + clamp(148px,13.65vw,199px) + clamp(12px,1.35vw,22px));max-width:92%;margin-inline:auto}
+}
