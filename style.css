@@ -324,7 +324,7 @@ cite{font-weight:400}
 .practice-copy h2 br{display:none}
 .practice-list{font-size:clamp(10.5px,.78vw,12.5px);line-height:1.55}
 .practice-rule{width:42px}
-.sound-practice>img{width:100%;max-width:546px;height:clamp(145px,13.4vw,195px);object-position:center 58%}
+.sound-practice>img{width:100%;max-width:546px;height:clamp(145px,13.4vw,195px);object-fit:contain;object-position:right center}
 @media(max-width:720px){
   .sound-practice{grid-template-columns:minmax(0,64.3fr) minmax(0,35.7fr)}
   .practice-copy{padding:10px 7px 10px 12px;gap:7px}
