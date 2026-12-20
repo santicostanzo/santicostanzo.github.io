@@ -579,3 +579,12 @@ cite{font-weight:400}
 @media(max-width:720px){
  .grid .archive-item[href="#release/risonanze-autocracy-of-deception-volume-iii"]{grid-template-columns:60% minmax(0,1fr);gap:clamp(12px,3.5vw,24px)}
 }
+
+/* Press testimonials: reuse the Home quotation band at a compact editorial scale. */
+.press-band{margin:12px 0 16px;padding:clamp(14px,1.6vw,24px)}
+.press-band blockquote{font-size:clamp(15px,1.4vw,21px);line-height:1.35;max-width:84%;font-weight:300;letter-spacing:-.02em;overflow-wrap:anywhere}
+.press-band cite{font-size:clamp(11px,1vw,13px);line-height:1.4}
+.press-band cite a{text-transform:uppercase;letter-spacing:.055em}
+.press-band cite span{color:#ddd}
+.press-band-end{margin-top:clamp(24px,4vw,48px)}
+@media(max-width:720px){.press-band{padding:14px;margin:12px 0 16px}.press-band blockquote{font-size:15px;max-width:84%}.press-band-end{margin-top:24px}}
