@@ -606,3 +606,6 @@ cite{font-weight:400}
 @media(min-width:721px){
  .home-practice-quote{width:calc(clamp(285px,26vw,410px) + clamp(148px,13.65vw,199px) + clamp(12px,1.35vw,22px));max-width:92%;margin-inline:auto}
 }
+
+/* Home mobile: consistent light album-title typography. */
+@media(max-width:720px){.home-archive .record-card .record-title strong{font-weight:300}}
