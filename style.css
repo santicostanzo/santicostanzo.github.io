@@ -558,3 +558,7 @@ cite{font-weight:400}
  .press-columns .print-document figcaption{gap:8px;margin-top:12px}
  .press-columns .print-document h3{font-size:clamp(19px,1.8vw,27px)}
 }
+
+/* Small original portrait introducing the biography */
+.bio-photo.author-portrait{width:min(27%,145px);margin-top:0}
+@media(max-width:720px){.bio-photo.author-portrait{float:none;width:min(34%,105px);margin:0 0 16px}}
