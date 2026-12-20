@@ -560,5 +560,6 @@ cite{font-weight:400}
 }
 
 /* Small original portrait introducing the biography */
-.bio-photo.author-portrait{width:min(27%,145px);margin-top:0}
-@media(max-width:720px){.bio-photo.author-portrait{float:none;width:min(34%,105px);margin:0 0 16px}}
+.bio-photo.author-portrait{float:none;clear:both;width:min(27%,145px);aspect-ratio:1;overflow:hidden;margin:16px 0 0 auto}
+.bio-photo.author-portrait img{width:100%;height:auto;transform:scale(1.15);transform-origin:50% 0}
+@media(max-width:720px){.bio-photo.author-portrait{width:min(34%,105px);margin:12px 0 0 auto}}
