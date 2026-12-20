@@ -588,3 +588,9 @@ cite{font-weight:400}
 .press-band cite span{color:#ddd}
 .press-band-end{margin-top:clamp(24px,4vw,48px)}
 @media(max-width:720px){.press-band{padding:14px;margin:12px 0 16px}.press-band blockquote{font-size:15px;max-width:84%}.press-band-end{margin-top:24px}}
+
+/* Press editorial rhythm */
+.press-band{margin-block:clamp(24px,3vw,42px)}
+.press-band-archive{margin-top:clamp(28px,4vw,56px)}
+.press-band-end{margin-top:clamp(32px,5vw,64px)}
+@media(max-width:720px){.press-band{margin-block:28px}.press-band-archive,.press-band-end{margin-top:36px}}
