@@ -220,7 +220,7 @@ cite{font-weight:400}
 .social-link svg{width:24px;height:24px;flex-shrink:0}
 .social-link small{margin:2px 0 0;font-size:11px;color:#666}
 .social-unavailable{color:#777}
-.contact-info>img{display:block;width:100%;height:auto;max-width:470px}
+.contact-info>img{display:block;width:100%;height:auto;max-width:240px}
 .contact-form{display:grid;gap:18px;align-content:start}
 .form-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .contact-form label{display:grid;gap:7px;font-size:13px;font-weight:500;letter-spacing:.055em;text-transform:uppercase}
@@ -268,7 +268,7 @@ cite{font-weight:400}
 .edition-meta{margin:9px 0 15px}
 .edition-link{font-size:12px}
 .contact-layout{display:flex;flex-direction:column;gap:28px}
-.contact-info>img{display:none}
+.contact-info>img{display:block;max-width:130px}
 .contact-info>p{font-size:22px}
 .social-list{margin:15px 0 0}
 .contact-form{border-top:1px solid;padding-top:25px}
