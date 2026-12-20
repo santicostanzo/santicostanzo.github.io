@@ -596,3 +596,9 @@ cite{font-weight:400}
 .press-band-archive{margin-top:clamp(28px,4vw,56px)}
 .press-band-end{margin-top:clamp(32px,5vw,64px)}
 @media(max-width:720px){.press-band{margin-block:28px}.press-band-archive,.press-band-end{margin-top:36px}}
+
+/* Desktop: a compact, centred Sound Practice composition. */
+@media(min-width:721px){
+ .sound-practice{width:max-content;max-width:92%;grid-template-columns:clamp(285px,26vw,410px) clamp(148px,13.65vw,199px);padding-right:clamp(12px,1.35vw,22px)}
+ .sound-practice>img{width:100%;object-position:center}
+}
