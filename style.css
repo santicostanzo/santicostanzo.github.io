@@ -522,3 +522,27 @@ cite{font-weight:400}
 .form-status[data-state="success"],.form-status[data-state="error"]{border-left:2px solid #111;padding-left:12px;color:#111}
 .form-privacy{font-size:12px;line-height:1.5;color:#555;margin:0}
 .form-privacy a{text-decoration:underline}
+
+/* Mobile discography: editorial alternating rows, with the original archive links and artwork. */
+@media(max-width:720px){
+ .grid .archive-item,.grid .archive-lead{
+  display:grid;grid-template-columns:42% minmax(0,1fr);
+  gap:clamp(15px,4.5vw,30px);align-items:center;
+  padding:clamp(22px,6vw,36px) 0;border-bottom:1px solid #b5b5b5;
+ }
+ .grid .archive-item:nth-child(even){
+  grid-template-columns:minmax(0,1fr) 40%;
+ }
+ .grid .archive-item:nth-child(odd) img{grid-column:1;grid-row:1}
+ .grid .archive-item:nth-child(odd) .archive-copy{grid-column:2;grid-row:1}
+ .grid .archive-item:nth-child(even) img{grid-column:2;grid-row:1}
+ .grid .archive-item:nth-child(even) .archive-copy{grid-column:1;grid-row:1}
+ .grid .archive-item img{width:100%;margin:0;align-self:center;object-fit:contain}
+ .grid .archive-item .archive-copy{min-width:0;max-width:none}
+ .grid .archive-item .archive-copy>div{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:7px;flex-wrap:nowrap}
+ .grid .archive-item small{font-size:11px;letter-spacing:.13em;color:#555;margin:0;font-weight:400}
+ .grid .archive-item strong{font-size:clamp(19px,5.1vw,29px);font-weight:400;line-height:1.13;letter-spacing:-.025em;overflow-wrap:anywhere}
+ .grid .archive-item .archive-copy>span:not(.catalogue-code){font-size:clamp(11px,3vw,15px);line-height:1.4;margin-top:5px}
+ .grid .archive-copy .catalogue-code{font-size:11px;line-height:1.4;margin-top:9px;overflow-wrap:anywhere}
+ .grid .archive-item:focus-visible{outline:2px solid #111;outline-offset:3px}
+}
