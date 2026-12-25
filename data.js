@@ -14,7 +14,6 @@ const releases=[
 ].map(([title,year,group,slug,id,sub,notes,credits],i)=>({title,year,group,slug,id,sub,notes,credits,i,catalogue:catalogueCodes[i],label:releaseLabels[i]||'Self-released',url:(i===2?'https://sopraleparti.bandcamp.com/':bc)+'album/'+slug}))
 const order=[0,3,6,1,4,7,2,5,8];
 const reviews={
-0:[['Trev’s Virtual Cassette Library','Trevor Lewis','https://trevor.se/2026/12/24/trevs-virtual-cassette-library-383/']],
 6:[['Touching Extremes','Massimo Ricci','https://touchingextremes.wordpress.com/2026/12/16/santi-costanzo-quello-che-resta/']],
 1:[['Beyond The Dust','Massimo Ricci','https://massimoriccibeyond.wordpress.com/2026/04/22/ciclica-autocracy-of-deception-volume-ii/']],
 2:[['Dizsonâncias','Margarida Azevedo','https://dizsonancias.wixsite.com/dizsonancias/post/interazioni-accidentale-trio']],
@@ -37,7 +36,6 @@ reviews[8].push(
  ['Beach Sloth','',deeprintPressSource]
 );
 const reviewMeta={
- 'RISONANZE':{'Trev’s Virtual Cassette Library':{date:'24 December 2026',editorial:true}},
  'Quello che resta':{'Touching Extremes':{date:'16 December 2026'}},
  'CICLICA':{'Beyond The Dust':{date:'22 April 2026'}},
  'Interazioni':{'Dizsonâncias':{date:'4 March 2019'}},
