@@ -612,6 +612,6 @@ cite{font-weight:400}
 
 /* Desktop Press masthead: shorter band, complete artwork without cropping. */
 @media(min-width:721px){
- .mast{aspect-ratio:2.2/1}
+ .mast{aspect-ratio:auto;height:clamp(240px,28vw,380px);padding:0}
  .mast:after{background-size:100% 100%,contain}
 }
