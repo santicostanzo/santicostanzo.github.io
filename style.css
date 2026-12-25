@@ -615,3 +615,6 @@ cite{font-weight:400}
  .mast{aspect-ratio:auto;height:clamp(240px,28vw,380px);padding:0}
  .mast:after{background-size:100% 100%,contain}
 }
+
+/* Desktop portrait aligned in scale with the smaller documentary photographs. */
+@media(min-width:721px){.bio-photo.author-portrait.portrait-desktop{width:min(24%,260px)}}
