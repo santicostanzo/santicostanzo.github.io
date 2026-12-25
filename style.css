@@ -609,3 +609,9 @@ cite{font-weight:400}
 
 /* Home mobile: consistent light album-title typography. */
 @media(max-width:720px){.home-archive .record-card .record-title strong{font-weight:300}}
+
+/* Desktop Press masthead: shorter band, complete artwork without cropping. */
+@media(min-width:721px){
+ .mast{aspect-ratio:2.2/1}
+ .mast:after{background-size:100% 100%,contain}
+}
