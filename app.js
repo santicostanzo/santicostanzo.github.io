@@ -65,6 +65,11 @@ function modularMaterialComposition(){
         </div>
         <div class="mmc-copy">
           <p>For me, improvisation is an intentional act of composition. It allows me to articulate musical ideas while remaining receptive to the unexpected qualities of the sound. Deciding where a phrase belongs and how it relates to other sounds is as much a part of composition as the act of playing itself.</p>
+        </div>
+      </section>
+      <section class="mmc-row mmc-instruments" aria-label="Instrumental sound material">
+        <figure class="mmc-photo mmc-archive mmc-instrument-tools"><img src="mmc/guitar-sound-tools.webp" alt="Bow, slides, EBow and other objects used in guitar sound exploration" width="1536" height="1503" loading="lazy"></figure>
+        <div class="mmc-copy">
           <p>I refer to this approach as Modular Material Composition. Distinct sonic elements can coexist while maintaining their individual character. A melodic figure may emerge from a dense texture, while a recurring fragment may acquire a different meaning as the music around it changes. These elements can overlap, alternate, recede or reappear, giving shape to the composition through their evolving relationships.</p>
         </div>
       </section>

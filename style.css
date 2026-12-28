@@ -677,3 +677,13 @@ cite{font-weight:400}
  .mmc-material>.mmc-photo{width:75%;max-width:340px;margin-inline:auto}
  .mmc-material{gap:26px}
 }
+
+/* Modular Material Composition — instrumental sound objects, with original colours. */
+.mmc-instruments{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-areas:"copy tools"}
+.mmc-instruments>.mmc-copy{grid-area:copy}
+.mmc-instrument-tools{grid-area:tools;width:min(78%,440px);justify-self:center}
+.mmc-instrument-tools img{filter:none;object-fit:contain}
+@media(max-width:720px){
+ .mmc-instruments{grid-template-columns:1fr;grid-template-areas:"tools" "copy";gap:26px;margin-bottom:42px}
+ .mmc-instrument-tools{width:75%;max-width:340px;margin-inline:auto}
+}
