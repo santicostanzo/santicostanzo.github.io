@@ -90,7 +90,7 @@ nav a:last-child{border:0}
 .practice-copy h2{font-size:clamp(28px,4.2vw,66px);font-weight:400;line-height:1.04;letter-spacing:.13em}
 .practice-rule{width:56px;border-top:1px solid}
 .practice-copy p{font-size:clamp(16px,1.3vw,20px);line-height:1.6;max-width:26ch}
-.sound-practice>img{display:block;width:100%;height:100%;max-height:430px;object-fit:cover;object-position:center}
+.sound-practice>.practice-image-link>img{display:block;width:100%;height:100%;max-height:430px;object-fit:cover;object-position:center}
 .about-bio>img{height:auto;max-height:850px;object-fit:contain;object-position:top left;background:#080808}
 .about-bio+.photos{grid-template-columns:repeat(4,1fr)}
 .about-bio+.photos img{height:100%;aspect-ratio:1;object-fit:cover}
@@ -108,7 +108,7 @@ nav a:last-child{border:0}
 .practice-copy h2{font-size:31px;letter-spacing:.1em}
 .practice-copy h2 br{display:none}
 .practice-copy p{max-width:38ch;line-height:1.5}
-.sound-practice>img{max-height:300px;object-fit:contain}
+.sound-practice>.practice-image-link>img{max-height:300px;object-fit:contain}
 .about-bio>img{max-height:430px;object-position:center}
 .about-bio+.photos{grid-template-columns:repeat(2,1fr)}
 .mast:after{left:60%}
@@ -290,7 +290,7 @@ cite{font-weight:400}
 .practice-copy{gap:clamp(12px,1.35vw,22px);padding:clamp(18px,2.7vw,42px) clamp(18px,3vw,48px)}
 .practice-copy h2{font-size:clamp(25px,3.35vw,53px)}
 .practice-list{font-size:clamp(12px,.94vw,15px)}
-.sound-practice>img{max-height:344px;min-height:0;object-fit:cover}
+.sound-practice>.practice-image-link>img{max-height:344px;min-height:0;object-fit:cover}
 @media(min-width:721px) and (max-width:975px){
   .practice-copy{padding:18px 22px}
   .practice-copy h2{font-size:clamp(25px,3.35vw,36px)}
@@ -300,13 +300,13 @@ cite{font-weight:400}
   .practice-copy{padding:17px 18px;gap:11px}
   .practice-copy h2{font-size:27px}
   .practice-list{font-size:12px}
-  .sound-practice>img{width:80%;height:auto;max-height:240px;object-fit:contain;justify-self:center}
+  .sound-practice>.practice-image-link>img{width:80%;height:auto;max-height:240px;object-fit:contain;justify-self:center}
 }
 
 /* Home: pull the artist's name towards the descriptor and make the cassette an accent. */
 .hero-type{padding-bottom:calc(clamp(72px,7vw,110px) + 18px)}
 .sound-practice{grid-template-columns:60% 40%;align-items:center}
-.sound-practice>img{width:100%;height:clamp(185px,20vw,270px);max-width:520px;max-height:none;object-fit:cover;justify-self:end}
+.sound-practice>.practice-image-link>img{width:100%;height:clamp(185px,20vw,270px);max-width:520px;max-height:none;object-fit:cover;justify-self:end}
 .practice-copy{align-self:stretch}
 @media(max-width:720px){
   .hero-type{padding-bottom:calc(clamp(25px,7vw,38px) + 10px)}
@@ -314,7 +314,7 @@ cite{font-weight:400}
   .practice-copy{padding:15px 8px 15px 13px;gap:10px;min-width:0}
   .practice-copy h2{font-size:clamp(23px,6.1vw,27px)}
   .practice-list{font-size:12px;line-height:1.55;letter-spacing:.04em}
-  .sound-practice>img{width:100%;height:auto;max-height:160px;aspect-ratio:1;object-fit:contain;justify-self:end;margin:0}
+  .sound-practice>.practice-image-link>img{width:100%;height:auto;max-height:160px;aspect-ratio:1;object-fit:contain;justify-self:end;margin:0}
 }
 
 /* Sound Practice as a low, horizontal editorial strip. */
@@ -324,14 +324,14 @@ cite{font-weight:400}
 .practice-copy h2 br{display:none}
 .practice-list{font-size:clamp(10.5px,.78vw,12.5px);line-height:1.55}
 .practice-rule{width:42px}
-.sound-practice>img{width:100%;max-width:546px;height:clamp(145px,13.4vw,195px);object-fit:contain;object-position:right center}
+.sound-practice>.practice-image-link>img{width:100%;max-width:546px;height:clamp(145px,13.4vw,195px);object-fit:contain;object-position:right center}
 @media(max-width:720px){
   .sound-practice{grid-template-columns:minmax(0,64.3fr) minmax(0,35.7fr)}
   .practice-copy{padding:10px 7px 10px 12px;gap:7px}
   .practice-copy h2{font-size:clamp(14.5px,4.23vw,19px);letter-spacing:.045em}
   .practice-list{font-size:10.5px;line-height:1.55;letter-spacing:.035em}
   .practice-rule{width:34px}
-  .sound-practice>img{max-width:none;height:auto;max-height:168px;aspect-ratio:1;object-fit:contain;object-position:center}
+  .sound-practice>.practice-image-link>img{max-width:none;height:auto;max-height:168px;aspect-ratio:1;object-fit:contain;object-position:center}
 }
 
 /* Press — editorial quotations and documentary archive. */
@@ -599,7 +599,7 @@ cite{font-weight:400}
 /* Desktop: a compact, centred Sound Practice composition. */
 @media(min-width:721px){
  .sound-practice{width:max-content;max-width:92%;grid-template-columns:clamp(285px,26vw,410px) clamp(148px,13.65vw,199px);padding-right:clamp(12px,1.35vw,22px)}
- .sound-practice>img{width:100%;object-position:center}
+ .sound-practice>.practice-image-link>img{width:100%;object-position:center}
 }
 
 /* Desktop: align the Ricci excerpt with the centred practice strip. */
@@ -618,3 +618,41 @@ cite{font-weight:400}
 
 /* Desktop portrait aligned in scale with the smaller documentary photographs. */
 @media(min-width:721px){.bio-photo.author-portrait.portrait-desktop{width:min(24%,260px)}}
+
+
+/* Sound Practice — dedicated editorial page. */
+.sound-practice>.practice-image-link{display:block;width:100%;min-width:0;justify-self:end}
+.sound-practice>.practice-image-link>img{display:block;margin-inline:auto}
+.practice-text-link{text-decoration:underline;text-underline-offset:.2em}
+.practice-text-link:hover,.practice-image-link:hover{opacity:.82}
+.practice-image-link:focus-visible,.practice-text-link:focus-visible,.mmc-return a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.mmc-page{display:block;margin:4% 0}
+.mmc-page>.page{font-size:clamp(2rem,4.6vw,4.8rem);letter-spacing:-.025em;line-height:1.10;margin:4% 0 3%}
+.mmc-story{max-width:1180px;margin:0 auto}
+.mmc-row{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,60px);margin-bottom:clamp(48px,6vw,90px)}
+.mmc-copy{min-width:0}
+.mmc-copy p{font-size:clamp(17px,1.4vw,21px);line-height:1.72;letter-spacing:-.012em;margin:0 0 1.15em}
+.mmc-copy p:last-child{margin-bottom:0}
+.mmc-opening .mmc-copy p:first-child{font-size:clamp(20px,1.75vw,26px);font-weight:300;line-height:1.45}
+.mmc-photo{margin:0;min-width:0}
+.mmc-photo img{width:100%;height:auto;display:block}
+.mmc-photo:not(.mmc-archive) img{filter:saturate(.88) contrast(.99)}
+.mmc-hero img{aspect-ratio:4/3;object-fit:cover}
+.mmc-dialogue{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.mmc-diptych{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1vw,15px)}
+.mmc-diptych img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.mmc-material{grid-template-columns:minmax(0,.84fr) minmax(0,1fr)}
+.mmc-material .mmc-photo{max-width:470px}
+.mmc-closing{width:min(73%,820px);margin:0 auto}
+.mmc-return{max-width:1180px;margin:clamp(28px,4vw,52px) auto 0;border-top:1px solid;padding:18px 0;font-size:15px}
+.mmc-return a{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:720px){
+  .mmc-page{margin:8% 0}
+  .mmc-page>.page{font-size:clamp(30px,8.5vw,47px);margin:8% 0 7%;overflow-wrap:normal}
+  .mmc-row{grid-template-columns:1fr;gap:22px;margin-bottom:38px}
+  .mmc-copy p{font-size:17px;line-height:1.68}
+  .mmc-opening .mmc-copy p:first-child{font-size:20px;line-height:1.48}
+  .mmc-diptych{gap:9px}
+  .mmc-material .mmc-photo{max-width:none}
+  .mmc-closing{width:100%}
+}

@@ -9,7 +9,7 @@ function featuredRelease(i, kind){
  return `<a class="record-card ${kind}" href="#release/${r.slug}"><img src="${i}.webp" alt="${r.title} cover"><div class="record-copy"><div class="record-title"><strong>${r.title}</strong><time>${r.year}</time></div>${kind==='featured'||kind==='wide'?'<p>'+r.sub+'</p>':''}<p class="catalogue-code">${esc(r.catalogue)}</p><div class="record-action">${kind==='wide'?'<span>Listen / details</span>':''}<span aria-hidden="true">→</span></div></div></a>`;
 }
 function home(){return `<section class="hero" aria-label="Artist introduction"><div class="hero-inner"><div class="hero-type"><p>Guitarist, Composer &amp; Improviser</p><h1><span>Santi</span> <span>Costanzo</span></h1></div><figure class="hero-photo"><img src="corrado-home.webp" alt="Santi Costanzo playing guitar in a coloured light projection" fetchpriority="high"></figure></div></section>
-<section class="sound-practice" aria-labelledby="practice-title"><div class="practice-copy"><h2 id="practice-title">Sound<br> Practice</h2><div class="practice-rule"></div><ul class="practice-list"><li>Electroacoustic Guitar Processes</li><li>Improvisation</li><li>Modular Material Composition</li><li>Tape &amp; Spectral Manipulation</li></ul></div><img src="sound-practice.webp" alt="An opened cassette and magnetic tape on a work surface"></section>
+<section class="sound-practice" aria-labelledby="practice-title"><div class="practice-copy"><h2 id="practice-title">Sound<br> Practice</h2><div class="practice-rule"></div><ul class="practice-list"><li>Electroacoustic Guitar Processes</li><li>Improvisation</li><li><a class="practice-text-link" href="#modular-material-composition">Modular Material Composition</a></li><li>Tape &amp; Spectral Manipulation</li></ul></div><a class="practice-image-link" href="#modular-material-composition" aria-label="Read about Modular Material Composition"><img src="sound-practice.webp" alt="An opened cassette and magnetic tape on a work surface"></a></section>
 <div class="editorial-quote home-practice-quote">${pressQuote({...pressQuotes.find(q=>q.author==='Massimo Ricci'),text:'A dazed wandering between a distorted concreteness and an unfathomable dreamlike setting.'})}</div>
 <section class="home-archive" aria-labelledby="archive-title"><div class="section"><h2 id="archive-title">Discography</h2><a href="#discography">Full discography <span aria-hidden="true">→</span></a></div><div class="strip"></div><div class="record-grid">${featuredRelease(0,'featured')}${featuredRelease(3,'compact')}${featuredRelease(6,'compact')}${featuredRelease(1,'wide')}</div><div class="black home-quote">${pressQuoteById('mastery')}</div></section>`}
 function catalogue(key){return `<h1 class="page">Discography</h1><div class="filters">${Object.entries(groups).map(([k,v])=>`<a href="#${k}" ${k===key?'aria-current="page"':''}>${v}</a>`).join('')}</div>${grid(order.filter(i=>key==='discography'||releases[i].group===key||(key==='albums'&&releases[i].group==='series')))}`}
@@ -47,7 +47,41 @@ const bioImages={
   11:['portrait-original.webp','Portrait of Santi Costanzo','right author-portrait portrait-desktop'],
   12:['portrait-original.webp','Portrait of Santi Costanzo','right author-portrait portrait-mobile']
 };
-function about(){return `<article class="bio about-bio"><h1 class="page">About</h1><div class="biography-copy">${biography.map((p,i)=>{const photo=bioImages[i];return `${photo?`<figure class="bio-photo ${photo[2]}"><img src="${photo[0]}" alt="${photo[1]}" ${i?'loading="lazy"':''}></figure>`:''}<p>${esc(p)}</p>`}).join('')}<small class="photo-byline" style="clear:both;margin-top:12px;font-size:9px">PH Corrado Lorenzo Vasquez · Portrait: Carlotta Zizza</small></div></article>`}
+function modularMaterialComposition(){
+  return `<article class="mmc-page">
+    <h1 class="page">Modular Material Composition</h1>
+    <div class="mmc-story">
+      <section class="mmc-row mmc-opening" aria-label="Guitar and magnetic tape">
+        <figure class="mmc-photo mmc-hero"><img src="mmc/tape-pedalboard.webp" alt="Cassette player and magnetic tape resting on a guitar pedalboard" width="1536" height="1152" fetchpriority="high"></figure>
+        <div class="mmc-copy">
+          <p>My compositional practice begins with the guitar, both as an instrument and as a source of sound material. A melodic phrase, an interval or a sustained note may retain its original character or undergo transformations that make the identity of the instrument barely recognisable.</p>
+          <p>Magnetic tape introduces a physical dimension to this material. Its grain, subtle fluctuations and irregularities become part of the musical expression. Beyond its function as a recording medium, tape can also suggest the direction of a composition. A recorded fragment becomes a musical presence in its own right, something I can listen to, respond to and develop through improvisation.</p>
+        </div>
+      </section>
+      <section class="mmc-row mmc-dialogue" aria-label="Improvisation and musical form">
+        <div class="mmc-copy">
+          <p>For me, improvisation is an intentional act of composition. It allows me to articulate musical ideas while remaining receptive to the unexpected qualities of the sound. Deciding where a phrase belongs and how it relates to other sounds is as much a part of composition as the act of playing itself.</p>
+          <p>I refer to this approach as Modular Material Composition. Distinct sonic elements can coexist while maintaining their individual character. A melodic figure may emerge from a dense texture, while a recurring fragment may acquire a different meaning as the music around it changes. These elements can overlap, alternate, recede or reappear, giving shape to the composition through their evolving relationships.</p>
+        </div>
+        <div class="mmc-diptych">
+          <figure class="mmc-photo mmc-archive"><img src="mmc/guitar-neck.webp" alt="Close-up of the guitar neck with chromatic distortion, 2020" width="695" height="1125" loading="lazy"></figure>
+          <figure class="mmc-photo mmc-archive"><img src="mmc/guitar-studio.webp" alt="Electric guitar and pedalboard in the studio, 2020" width="695" height="1050" loading="lazy"></figure>
+        </div>
+      </section>
+      <section class="mmc-row mmc-material" aria-label="Material and spatial perception">
+        <figure class="mmc-photo"><img src="mmc/tape-workbench.webp" alt="Opened cassette, magnetic tape and tools on the workbench" width="1536" height="1503" loading="lazy"></figure>
+        <div class="mmc-copy">
+          <p>The coexistence of digital clarity and analogue instability is central to this practice. Different states of the same sound can inhabit a shared musical space, creating contrasts in definition, proximity and depth. Space is therefore not simply an environment in which sound is placed, but a compositional dimension in its own right.</p>
+          <p>My interest lies in how the identity of a sound changes through transformation and through its relationship with other sounds, and how these changes shape our perception of time and space.</p>
+        </div>
+      </section>
+      <figure class="mmc-photo mmc-closing"><img src="mmc/tape-loop.webp" alt="Magnetic tape extending from a cassette player" width="1536" height="1152" loading="lazy"></figure>
+    </div>
+    <div class="mmc-return"><a href="#about">Back to About</a></div>
+  </article>`;
+}
+
+function about(){return `<article class="bio about-bio"><h1 class="page">About</h1><div class="biography-copy">${biography.map((p,i)=>{const photo=bioImages[i];return `${photo?`<figure class="bio-photo ${photo[2]}"><img src="${photo[0]}" alt="${photo[1]}" ${i?'loading="lazy"':''}></figure>`:''}<p>${i===biography.length-1?esc(p).replace("modular material composition",'<a href="#modular-material-composition">Modular Material Composition</a>'):esc(p)}</p>`}).join('')}<small class="photo-byline" style="clear:both;margin-top:12px;font-size:9px">PH Corrado Lorenzo Vasquez · Portrait: Carlotta Zizza</small></div></article>`}
 const editionsData=[
   [0,'CD-R · Jewel case',['Risonanze.webp']],
   [3,'Cassette',['stereo-type.webp']],
@@ -77,7 +111,7 @@ function layoutPressArchive(){
 }
 if(pressDesktop.addEventListener)pressDesktop.addEventListener('change',layoutPressArchive);
 else pressDesktop.addListener(layoutPressArchive);
-function render(){let [key,sub]=location.hash.slice(1).split('/'),r=releases.find(x=>x.slug===sub);toggle(false);main.innerHTML=Object.hasOwn(groups,key)?catalogue(key):key==='release'&&r?release(r):key==='press'?press(sub):key==='about'?about():key==='editions'?editions():key==='contact'?contact():home();layoutPressArchive();document.body.classList.toggle("cover",!!main.querySelector(".hero"));document.title=main.querySelector('h1').innerText.replace(/\n/g,' ')+(main.querySelector('.hero')?'':' — Santi Costanzo');nav.querySelectorAll('a').forEach(a=>a.classList.toggle('current',a.hash==='#'+(Object.hasOwn(groups,key)||key==='release'?'discography':key)));window.scrollTo(0,0);if(sub&&key==='press')main.querySelector('details[open]')?.scrollIntoView();main.focus({preventScroll:true})}
+function render(){let [key,sub]=location.hash.slice(1).split('/'),r=releases.find(x=>x.slug===sub);toggle(false);main.innerHTML=Object.hasOwn(groups,key)?catalogue(key):key==='release'&&r?release(r):key==='press'?press(sub):key==='about'?about():key==='modular-material-composition'?modularMaterialComposition():key==='editions'?editions():key==='contact'?contact():home();layoutPressArchive();document.body.classList.toggle("cover",!!main.querySelector(".hero"));document.title=main.querySelector('h1').innerText.replace(/\n/g,' ')+(main.querySelector('.hero')?'':' — Santi Costanzo');nav.querySelectorAll('a').forEach(a=>a.classList.toggle('current',a.hash==='#'+(Object.hasOwn(groups,key)||key==='release'?'discography':key==='modular-material-composition'?'about':key)));window.scrollTo(0,0);if(sub&&key==='press')main.querySelector('details[open]')?.scrollIntoView();main.focus({preventScroll:true})}
 document.querySelector('#toplink').onclick=e=>{e.preventDefault();window.scrollTo(0,0);document.querySelector('.brand').focus()};window.onhashchange=render;render()
 
 // The physical photographs can be viewed in-place, without leaving the site.
@@ -120,3 +154,4 @@ main.addEventListener('submit',async e=>{
     button.textContent='Send message';
   }
 });
+
