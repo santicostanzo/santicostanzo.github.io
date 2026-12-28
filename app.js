@@ -55,8 +55,8 @@ function modularMaterialComposition(){
         <figure class="mmc-photo mmc-hero"><img src="mmc/tape-pedalboard.webp" alt="Cassette player and magnetic tape resting on a guitar pedalboard" width="1536" height="1152" fetchpriority="high"></figure>
         <div class="mmc-copy">
           <p>My compositional practice begins with the guitar, both as an instrument and as a source of sound material. A melodic phrase, an interval or a sustained note may retain its original character or undergo transformations that make the identity of the instrument barely recognisable.</p>
-          <p>I explore different guitar tunings, listening to how the intervals between the strings shape resonance and suggest new harmonic and melodic possibilities. For me, choosing a tuning is already a compositional decision.</p>
-          <p>Magnetic tape introduces a physical dimension to this material. Its grain, subtle fluctuations and irregularities become part of the musical expression. Sometimes the tape itself suggests the direction a piece might take. A recorded fragment becomes a musical presence in its own right, something I can listen to, respond to and develop through improvisation.</p>
+          <p>I explore different guitar tunings, listening to how the intervals between the strings shape resonance and open up new harmonic and melodic possibilities. Choosing a tuning is already a compositional decision.</p>
+          <p>Magnetic tape introduces a physical dimension to this material. Its grain, subtle fluctuations and irregularities become part of the musical expression. Sometimes the tape itself suggests the direction a piece might take. A recorded fragment acquires a presence of its own, something I can listen to, respond to and develop through improvisation.</p>
         </div>
       </section>
       <section class="mmc-row mmc-dialogue" aria-label="Improvisation and musical form">
@@ -65,20 +65,20 @@ function modularMaterialComposition(){
           <figure class="mmc-photo mmc-archive"><img src="mmc/guitar-studio.webp" alt="Electric guitar and pedalboard in the studio, 2020" width="695" height="1050" loading="lazy"></figure>
         </div>
         <div class="mmc-copy">
-          <p>For me, improvisation is an intentional act of composition. It allows me to articulate musical ideas while remaining receptive to the unexpected qualities of the sound. Deciding where a phrase belongs and how it relates to other sounds is as much a part of composition as the act of playing itself.</p>
+          <p>Improvisation is an intentional act of composition. It allows me to articulate musical ideas while remaining receptive to the unexpected qualities of sound. Deciding where a phrase belongs and how it relates to other sounds is as much a part of composing as playing itself.</p>
         </div>
       </section>
       <section class="mmc-row mmc-instruments" aria-label="Instrumental sound material">
         <figure class="mmc-photo mmc-archive mmc-instrument-tools"><img src="mmc/guitar-sound-tools.webp" alt="Bow, slides, EBow and other objects used in guitar sound exploration" width="1536" height="1503" loading="lazy"></figure>
         <div class="mmc-copy">
-          <p>I refer to this approach as Modular Material Composition. Distinct sonic elements can coexist while maintaining their individual character. A melodic figure may emerge from a dense texture, while a recurring fragment may acquire a different meaning as the music around it changes. These elements can overlap, alternate, recede or reappear. The changing relationships between them gradually shape the composition.</p>
+          <p>I refer to this approach as Modular Material Composition. Distinct sonic elements can coexist while maintaining their individual character. A melodic figure may emerge from a dense texture, while a recurring fragment may acquire a different meaning as the music around it evolves. These elements can overlap, alternate, recede or reappear. Their shifting relationships gradually shape the piece.</p>
         </div>
       </section>
       <section class="mmc-row mmc-material" aria-label="Material and spatial perception">
         <figure class="mmc-photo"><img src="mmc/tape-workbench.webp" alt="Opened cassette, magnetic tape and tools on the workbench" width="1536" height="1503" loading="lazy"></figure>
         <div class="mmc-copy">
           <p>The coexistence of digital clarity and analogue instability is central to this practice. Different states of the same sound can inhabit a shared musical space, creating contrasts in definition, proximity and depth. Space is not simply an environment in which sound is placed; it becomes part of the composition itself.</p>
-          <p>I am interested in how the identity of a sound changes through transformation and through its relationship with other sounds, and how these changes shape our perception of time and space.</p>
+          <p>I am interested in how the identity of a sound evolves through transformation and its relationship with other sounds, and how this shapes our perception of time and space.</p>
         </div>
       </section>
       <figure class="mmc-photo mmc-closing"><img src="mmc/tape-loop.webp" alt="Magnetic tape extending from a cassette player" width="1536" height="1152" loading="lazy"></figure>
