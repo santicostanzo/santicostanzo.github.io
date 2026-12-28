@@ -656,3 +656,14 @@ cite{font-weight:400}
   .mmc-material .mmc-photo{max-width:none}
   .mmc-closing{width:100%}
 }
+
+/* Home — hierarchy within Sound Practice. */
+.sound-practice .practice-details{display:grid;gap:clamp(7px,.65vw,10px);min-width:0;width:100%}
+.sound-practice .practice-subtitle{margin:0;font-size:clamp(12px,1.05vw,16px);line-height:1.35;font-weight:600;letter-spacing:.025em;text-transform:uppercase;overflow-wrap:normal}
+.sound-practice .practice-subtitle a{text-underline-offset:.2em}
+.sound-practice .practice-list li{font-size:inherit;letter-spacing:inherit;white-space:normal}
+@media(max-width:720px){
+ .sound-practice .practice-subtitle{font-size:clamp(11px,3.05vw,13px);letter-spacing:.018em;line-height:1.35}
+ .sound-practice .practice-details{gap:7px}
+ .sound-practice .practice-list{font-size:clamp(10px,2.7vw,12px);letter-spacing:.015em;line-height:1.55}
+}
