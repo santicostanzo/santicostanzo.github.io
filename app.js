@@ -55,6 +55,7 @@ function modularMaterialComposition(){
         <figure class="mmc-photo mmc-hero"><img src="mmc/tape-pedalboard.webp" alt="Cassette player and magnetic tape resting on a guitar pedalboard" width="1536" height="1152" fetchpriority="high"></figure>
         <div class="mmc-copy">
           <p>My compositional practice begins with the guitar, both as an instrument and as a source of sound material. A melodic phrase, an interval or a sustained note may retain its original character or undergo transformations that make the identity of the instrument barely recognisable.</p>
+          <p>I explore different guitar tunings, listening to how the intervals between the strings shape resonance and suggest new harmonic and melodic possibilities. For me, choosing a tuning is already a compositional decision.</p>
           <p>Magnetic tape introduces a physical dimension to this material. Its grain, subtle fluctuations and irregularities become part of the musical expression. Sometimes the tape itself suggests the direction a piece might take. A recorded fragment becomes a musical presence in its own right, something I can listen to, respond to and develop through improvisation.</p>
         </div>
       </section>
