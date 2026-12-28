@@ -59,13 +59,13 @@ function modularMaterialComposition(){
         </div>
       </section>
       <section class="mmc-row mmc-dialogue" aria-label="Improvisation and musical form">
-        <div class="mmc-copy">
-          <p>For me, improvisation is an intentional act of composition. It allows me to articulate musical ideas while remaining receptive to the unexpected qualities of the sound. Deciding where a phrase belongs and how it relates to other sounds is as much a part of composition as the act of playing itself.</p>
-          <p>I refer to this approach as Modular Material Composition. Distinct sonic elements can coexist while maintaining their individual character. A melodic figure may emerge from a dense texture, while a recurring fragment may acquire a different meaning as the music around it changes. These elements can overlap, alternate, recede or reappear, giving shape to the composition through their evolving relationships.</p>
-        </div>
         <div class="mmc-diptych">
           <figure class="mmc-photo mmc-archive"><img src="mmc/guitar-neck.webp" alt="Close-up of the guitar neck with chromatic distortion, 2020" width="695" height="1125" loading="lazy"></figure>
           <figure class="mmc-photo mmc-archive"><img src="mmc/guitar-studio.webp" alt="Electric guitar and pedalboard in the studio, 2020" width="695" height="1050" loading="lazy"></figure>
+        </div>
+        <div class="mmc-copy">
+          <p>For me, improvisation is an intentional act of composition. It allows me to articulate musical ideas while remaining receptive to the unexpected qualities of the sound. Deciding where a phrase belongs and how it relates to other sounds is as much a part of composition as the act of playing itself.</p>
+          <p>I refer to this approach as Modular Material Composition. Distinct sonic elements can coexist while maintaining their individual character. A melodic figure may emerge from a dense texture, while a recurring fragment may acquire a different meaning as the music around it changes. These elements can overlap, alternate, recede or reappear, giving shape to the composition through their evolving relationships.</p>
         </div>
       </section>
       <section class="mmc-row mmc-material" aria-label="Material and spatial perception">

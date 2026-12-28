@@ -667,3 +667,13 @@ cite{font-weight:400}
  .sound-practice .practice-details{gap:7px}
  .sound-practice .practice-list{font-size:clamp(10px,2.7vw,12px);letter-spacing:.015em;line-height:1.55}
 }
+
+/* Modular Material Composition — alternate the guitar diptych, text and workbench. */
+.mmc-dialogue{grid-template-areas:"copy diptych"}
+.mmc-dialogue>.mmc-copy{grid-area:copy}
+.mmc-dialogue>.mmc-diptych{grid-area:diptych}
+@media(max-width:720px){
+ .mmc-dialogue{grid-template-areas:"diptych" "copy";gap:26px;margin-bottom:42px}
+ .mmc-material>.mmc-photo{width:75%;max-width:340px;margin-inline:auto}
+ .mmc-material{gap:26px}
+}
