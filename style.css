@@ -687,3 +687,6 @@ cite{font-weight:400}
  .mmc-instruments{grid-template-columns:1fr;grid-template-areas:"tools" "copy";gap:26px;margin-bottom:42px}
  .mmc-instrument-tools{width:75%;max-width:340px;margin-inline:auto}
 }
+
+/* Sound Practice: keep each descriptor on one line at a shared responsive scale. */
+.sound-practice .practice-list li{white-space:nowrap;font-size:min(1em,3.8cqi);letter-spacing:.015em}
