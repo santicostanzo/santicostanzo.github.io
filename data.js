@@ -14,7 +14,7 @@ const releases=[
 ].map(([title,year,group,slug,id,sub,notes,credits],i)=>({title,year,group,slug,id,sub,notes,credits,i,catalogue:catalogueCodes[i],label:releaseLabels[i]||'Self-released',url:(i===2?'https://sopraleparti.bandcamp.com/':bc)+'album/'+slug}))
 const order=[0,3,6,1,4,7,2,5,8];
 const reviews={
-6:[['Touching Extremes','Massimo Ricci','https://touchingextremes.wordpress.com/2026/12/16/santi-costanzo-quello-che-resta/']],
+6:[['Houz-Motik Magazine','La Rédaction','https://houz-motik.fr/2026/12/quello-che-resta-ce-que-la-bande-laisse-entendre/'],['Touching Extremes','Massimo Ricci','https://touchingextremes.wordpress.com/2026/12/16/santi-costanzo-quello-che-resta/']],
 1:[['Beyond The Dust','Massimo Ricci','https://massimoriccibeyond.wordpress.com/2026/04/22/ciclica-autocracy-of-deception-volume-ii/']],
 2:[['Dizsonâncias','Margarida Azevedo','https://dizsonancias.wixsite.com/dizsonancias/post/interazioni-accidentale-trio']],
 5:[['Musica Jazz','Sandro Cerini','https://www.musicajazz.it/autocracy-of-deception-santi-costanzo/'],['Avant Music News','Daniel Barbiero','https://avantmusicnews.com/2019/02/04/amn-reviews-santi-costanzo-autocracy-of-deception-vol-1-setola-di-maiale-sm3780-alan-courtis-buchla-gtr-firework-editions-fer1122/'],['Percorsi Musicali','Ettore Garzia','https://www.percorsimusicali.eu/2019/01/24/poche-note-sullimprovvisazione-italiana-commentare-le-autocrazie/'],["Jazz’halo",'Georges Tonla Briquet','https://www.jazzhalo.be/reviews/cdlpk7-reviews/s/santi-costanzo-autocracy-of-deception-vol1/'],['L’Isola che non c’era','Alberto Bazzurro','https://www.lisolachenoncera.it/rivista/rubriche/su-di-corda/'],['NeuGuitars','Andrea Aguzzi','https://neuguitars.wordpress.com/2019/03/26/recensione-di-autocracy-of-deception-vol-1-di-santi-costanzo-setola-di-maiale-2018-su-neuguitars-blog/'],['Improvised','Craig Premo','https://www.setoladimaiale.net/catalogue/view/SM3780']],
@@ -36,7 +36,7 @@ reviews[8].push(
  ['Beach Sloth','',deeprintPressSource]
 );
 const reviewMeta={
- 'Quello che resta':{'Touching Extremes':{date:'16 December 2026'}},
+ 'Quello che resta':{'Houz-Motik Magazine':{date:'31 December 2026'},'Touching Extremes':{date:'16 December 2026'}},
  'CICLICA':{'Beyond The Dust':{date:'22 April 2026'}},
  'Interazioni':{'Dizsonâncias':{date:'4 March 2019'}},
  'Autocracy of Deception, Volume I':{
